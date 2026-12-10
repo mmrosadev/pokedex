@@ -1,0 +1,32 @@
+# Bancos de dados SQLite e arquivos temporários de execução (WAL/Journal)
+*.sqlite3
+*.sqlite
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Ambientes virtuais e variáveis de ambiente
+venv/
+.venv/
+env/
+.env
+
+# Logs, arquivos temporários e mídias locais
+*.log
+*.tmp
+*.temp
+media/
+
+# Arquivos gerados pelo sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
