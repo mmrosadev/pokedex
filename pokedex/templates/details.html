@@ -30,7 +30,8 @@
             </div>
         </main>
         <footer>
-            <a class="action-btn" href="{% url 'load_pokemons' %}">
+            <a class="action-btn"
+                href="{{ request.META.HTTP_REFERER|default:request.build_absolute_uri }}">
                 <div>GoBack</div>
             </a>
         </footer>
