@@ -1,4 +1,4 @@
-# PokeAPI Django Spike
+# Pokedex Django Spike
 
 This project is a study project and a spike created to learn and practice the fundamental concepts of the Django framework. It uses Docker and Docker Compose for development and integrates with the [PokéAPI](https://pokeapi.co/) to list Pokémon and display their details.
 
