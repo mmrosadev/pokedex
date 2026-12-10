@@ -2,32 +2,36 @@
 
 <!DOCTYPE html>
 <html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{% static 'css/reset.css' %}">
-    <link rel="stylesheet" href="{% static 'css/global.css' %}">
-    <link rel="stylesheet" href="{% static 'css/details.css' %}">
-    <title>Pokedex</title>
-</head>
-<body>
-    <header><h1>Pokedex</h1></header>
-    <main>
-        <div class="details-container">
-            {% if pokemon %}
-            <img src="{{ pokemon.image }}" alt="{{ pokemon.name }}" class="pokemon-img"/>
-            <div class="description-container">
-                <h1>Name: {{ pokemon.name}}</h1>
-                <p>Height: {{ pokemon.height}}</p>
-                <p>Weight: {{ pokemon.weight}}</p>
-            </div>
-            {% else %}
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{% static 'css/reset.css' %}">
+        <link rel="stylesheet" href="{% static 'css/global.css' %}">
+        <link rel="stylesheet" href="{% static 'css/details.css' %}">
+        <title>Pokedex</title>
+        <link rel="icon" type="image/x-icon"
+            href="{% static 'images/pokeball.svg' %}">
+    </head>
+    <body>
+        <header><h1>Pokedex</h1></header>
+        <main>
+            <div class="details-container">
+                {% if pokemon %}
+                <img src="{{ pokemon.image }}" alt="{{ pokemon.name }}"
+                    class="pokemon-img" />
+                <div class="description-container">
+                    <h1>Name: {{ pokemon.name}}</h1>
+                    <p>Height: {{ pokemon.height}}</p>
+                    <p>Weight: {{ pokemon.weight}}</p>
+                </div>
+                {% else %}
                 <p>Pokemon not found</p>
-            {% endif %}
-        </div>
-    </main>
-    <footer>
-        <a class="action-btn" href="{% url 'load_pokemons' %}"><div>Go Back</div></a>
-    </footer>
-</body>
+                {% endif %}
+            </div>
+        </main>
+        <footer>
+            <a class="action-btn" href="{% url 'load_pokemons' %}"><div>Go
+                    Back</div></a>
+        </footer>
+    </body>
 </html>
