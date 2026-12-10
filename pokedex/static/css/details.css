@@ -1,16 +1,16 @@
-.details-container{
+.details-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     color: #1e40af;
 }
 
-.pokemon-img{
+.pokemon-img {
     width: 400px;
     height: 400px;
 }
 
-.description-container{
+.description-container {
     padding: 20px 0px;
     display: flex;
     flex-direction: column;
