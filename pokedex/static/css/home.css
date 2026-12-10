@@ -1,0 +1,45 @@
+.card-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.card{
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border: none;
+}
+
+.card-image{
+    width: 200px;
+    height: 160px;
+}
+
+.card-name{
+    width: 200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0); 
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-5px);
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(5px);
+    }
+}
+
+.card-image:hover{
+    animation: shake 0.5s;
+}
