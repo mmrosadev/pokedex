@@ -27,10 +27,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     '0.0.0.0', 'localhost', '127.0.0.1', 
-    'pokedex-nine-gules.vercel.app', 
-    'pokedex-pdeql6ucj-mmrosatabs-projects.vercel.app',
-    'pokedex-1w8xma593-mmrosatabs-projects.vercel.app'
-    ]
+    '.vercel.app',
+]
 
 
 # Application definition
