@@ -25,7 +25,12 @@ SECRET_KEY = 'django-insecure-!kj37iv^2s6n0o4wozzr$_d1^+3b4uqha0=q)g_u!$l+3+$^7i
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['0.0.0.0', 'localhost', '127.0.0.1', 'pokedex-nine-gules.vercel.app', 'pokedex-pdeql6ucj-mmrosatabs-projects.vercel.app']
+ALLOWED_HOSTS = [
+    '0.0.0.0', 'localhost', '127.0.0.1', 
+    'pokedex-nine-gules.vercel.app', 
+    'pokedex-pdeql6ucj-mmrosatabs-projects.vercel.app',
+    'pokedex-1w8xma593-mmrosatabs-projects.vercel.app'
+    ]
 
 
 # Application definition
